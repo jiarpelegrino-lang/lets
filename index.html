@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Account Hub</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(270deg, #0f172a, #1e293b, #0f172a);
+      background-size: 600% 600%;
+      animation: gradientMove 10s ease infinite;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 30px;
+      border-radius: 12px;
+      width: 90%;
+      max-width: 350px;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: block;
+      margin: 10px 0;
+      padding: 12px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: all 0.25s ease;
+    }
+
+    .facebook { background: #1877F2; }
+    .instagram { background: #E1306C; }
+    .youtube { background: #FF0000; }
+    .tiktok { background: #000000; }
+
+    .btn:hover {
+      opacity: 0.85;
+    }
+
+    .btn:active {
+      transform: scale(0.96);
+    }
+
+    .facebook:hover { box-shadow: 0 0 15px #1877F2; }
+    .instagram:hover { box-shadow: 0 0 15px #E1306C; }
+    .youtube:hover { box-shadow: 0 0 15px #FF0000; }
+    .tiktok:hover { box-shadow: 0 0 15px #ffffff; }
+
+    .avatar {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        margin-bottom: 10px;
+    }
+
+    .bio {
+        font-size: 14px;
+        color: #cbd5f5;
+        margin-bottom: 20px;
+    }
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+  </style>
+
+</head>
+<body>
+
+  <div class="card">
+    <h1>My Accounts</h1>
+
+    <img src="https://via.placeholder.com/100" class="avatar">
+    <h2>Your Name</h2>
+    <p class="bio">Your short bio here</p>
+
+```
+<a class="btn facebook" href="#">📘 Facebook</a>
+<a class="btn instagram" href="#">📸 Instagram</a>
+<a class="btn youtube" href="#">▶️ YouTube</a>
+<a class="btn tiktok" href="#">🎵 TikTok</a>
+```
+
+  </div>
+
+</body>
+</html>
